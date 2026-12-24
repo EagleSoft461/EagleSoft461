@@ -156,7 +156,7 @@ to strengthen software engineering fundamentals and problem-solving skills.
 ---
 
 ### 📫 Let's Connect
-<p align="center"> <a href="https://instagram.com/AliorhnQK3_1"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"> </a> <a href="https://www.linkedin.com/in/ali-orhan-ok-309a2a38a"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"> </a> <a href="https://medium.com/@Aliorhan"> <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"> </a> <a href="mailto:aliorhanok78@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"> </a> </p>
+<p align="center"> <a href="https://www.instagram.com/ali_orhnn7/"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"> </a> <a href="https://www.linkedin.com/in/ali-orhan-ok-309a2a38a"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"> </a> <a href="https://medium.com/@Aliorhan"> <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"> </a> <a href="mailto:aliorhanok78@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"> </a> </p>
 
 ---
 *“Code is like humor. When you have to explain it, it’s bad.”*
